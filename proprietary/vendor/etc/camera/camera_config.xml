@@ -143,7 +143,6 @@ LensInfo : Information of the lens present in the module.
   <CameraModuleConfig>
     <CameraId>1</CameraId>
     <SensorName>gc5025</SensorName>   
-	  <EepromName>gc5025_otp</EepromName>
     <FlashName>pmic</FlashName>
    	<ChromatixName>gc5025_chromatix</ChromatixName>
 	<ModesSupported>1</ModesSupported>

@@ -16,6 +16,7 @@
 
 PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/bin/ATFWD-daemon:system/bin/ATFWD-daemon \
+    vendor/leke/L05/proprietary/bin/btnvtool:system/bin/btnvtool \
     vendor/leke/L05/proprietary/bin/adsprpcd:system/bin/adsprpcd \
     vendor/leke/L05/proprietary/bin/cnd:system/bin/cnd \
     vendor/leke/L05/proprietary/bin/energy-awareness:system/bin/energy-awareness \
@@ -102,16 +103,6 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/etc/firmware/rampatch_tlv_3.0.tlv:system/etc/firmware/rampatch_tlv_3.0.tlv \
     vendor/leke/L05/proprietary/etc/firmware/rampatch_tlv_3.2.tlv:system/etc/firmware/rampatch_tlv_3.2.tlv \
     vendor/leke/L05/proprietary/etc/firmware/wlan/prima/WCNSS_cfg.dat:system/etc/firmware/wlan/prima/WCNSS_cfg.dat \
-    vendor/leke/L05/proprietary/vendor/etc/libnfc-brcm.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-brcm.conf \
-    vendor/leke/L05/proprietary/vendor/etc/libnfc-mtp_default.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-mtp_default.conf \
-    vendor/leke/L05/proprietary/vendor/etc/libnfc-mtp_rf1.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-mtp_rf1.conf \
-    vendor/leke/L05/proprietary/vendor/etc/libnfc-mtp_rf2.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-mtp_rf2.conf \
-    vendor/leke/L05/proprietary/vendor/etc/libnfc-nxp_default.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp_default.conf \
-    vendor/leke/L05/proprietary/vendor/etc/libnfc-qrd_default.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-qrd_default.conf \
-    vendor/leke/L05/proprietary/vendor/etc/libnfc-qrd_rf1.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-qrd_rf1.conf \
-    vendor/leke/L05/proprietary/vendor/etc/libnfc-qrd_rf2.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-qrd_rf2.conf \
-    vendor/leke/L05/proprietary/vendor/etc/nqnfcee_access.xml:$(TARGET_COPY_OUT_VENDOR)/etc/nqnfcee_access.xml \
-    vendor/leke/L05/proprietary/vendor/etc/nqnfcse_access.xml:$(TARGET_COPY_OUT_VENDOR)/etc/nqnfcse_access.xml \
     vendor/leke/L05/proprietary/etc/permissions/cneapiclient.xml:system/etc/permissions/cneapiclient.xml \
     vendor/leke/L05/proprietary/etc/permissions/com.qti.dpmframework.xml:system/etc/permissions/com.qti.dpmframework.xml \
     vendor/leke/L05/proprietary/etc/permissions/com.qti.location.sdk.xml:system/etc/permissions/com.qti.location.sdk.xml \
@@ -139,15 +130,6 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/lib64/libOmxVpp.so:system/lib64/libOmxVpp.so \
     vendor/leke/L05/proprietary/lib64/libloc_ds_api.so:system/lib64/libloc_ds_api.so \
     vendor/leke/L05/proprietary/lib64/libvpplibrary.so:system/lib64/libvpplibrary.so \
-    vendor/leke/L05/proprietary/vendor/app/CABLService/oat/arm64/CABLService.odex:$(TARGET_COPY_OUT_VENDOR)/app/CABLService/oat/arm64/CABLService.odex \
-    vendor/leke/L05/proprietary/vendor/app/DataStorageCleanerService/oat/arm64/DataStorageCleanerService.odex:$(TARGET_COPY_OUT_VENDOR)/app/DataStorageCleanerService/oat/arm64/DataStorageCleanerService.odex \
-    vendor/leke/L05/proprietary/vendor/app/GsmaNfcService/oat/arm64/GsmaNfcService.odex:$(TARGET_COPY_OUT_VENDOR)/app/GsmaNfcService/oat/arm64/GsmaNfcService.odex \
-    vendor/leke/L05/proprietary/vendor/app/SVIService/oat/arm64/SVIService.odex:$(TARGET_COPY_OUT_VENDOR)/app/SVIService/oat/arm64/SVIService.odex \
-    vendor/leke/L05/proprietary/vendor/app/SmartcardService/oat/arm64/SmartcardService.odex:$(TARGET_COPY_OUT_VENDOR)/app/SmartcardService/oat/arm64/SmartcardService.odex \
-    vendor/leke/L05/proprietary/vendor/app/StorageCleaner/oat/arm64/StorageCleaner.odex:$(TARGET_COPY_OUT_VENDOR)/app/StorageCleaner/oat/arm64/StorageCleaner.odex \
-    vendor/leke/L05/proprietary/vendor/app/colorservice/oat/arm64/colorservice.odex:$(TARGET_COPY_OUT_VENDOR)/app/colorservice/oat/arm64/colorservice.odex \
-    vendor/leke/L05/proprietary/vendor/app/ims/oat/arm64/ims.odex:$(TARGET_COPY_OUT_VENDOR)/app/ims/oat/arm64/ims.odex \
-    vendor/leke/L05/proprietary/vendor/app/imssettings/oat/arm64/imssettings.odex:$(TARGET_COPY_OUT_VENDOR)/app/imssettings/oat/arm64/imssettings.odex \
     vendor/leke/L05/proprietary/vendor/bin/LKCore:$(TARGET_COPY_OUT_VENDOR)/bin/LKCore \
     vendor/leke/L05/proprietary/vendor/bin/audioflacapp:$(TARGET_COPY_OUT_VENDOR)/bin/audioflacapp \
     vendor/leke/L05/proprietary/vendor/bin/chamomile_provision:$(TARGET_COPY_OUT_VENDOR)/bin/chamomile_provision \
@@ -319,7 +301,6 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/vendor/lib/libavenhancements.so:$(TARGET_COPY_OUT_VENDOR)/lib/libavenhancements.so \
     vendor/leke/L05/proprietary/vendor/lib/libbase64.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbase64.so \
     vendor/leke/L05/proprietary/vendor/lib/libbccQTI.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbccQTI.so \
-    vendor/leke/L05/proprietary/vendor/lib/libbt-vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbt-vendor.so \
     vendor/leke/L05/proprietary/vendor/lib/libbtnv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbtnv.so \
     vendor/leke/L05/proprietary/vendor/lib/libc2d30-a3xx.so:$(TARGET_COPY_OUT_VENDOR)/lib/libc2d30-a3xx.so \
     vendor/leke/L05/proprietary/vendor/lib/libc2d30-a4xx.so:$(TARGET_COPY_OUT_VENDOR)/lib/libc2d30-a4xx.so \
@@ -1499,6 +1480,8 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/vendor/lib/libmmipstreamsourcehttp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmipstreamsourcehttp.so \
     vendor/leke/L05/proprietary/vendor/lib/libmmipstreamutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmipstreamutils.so \
     vendor/leke/L05/proprietary/vendor/lib/libmmjpeg.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmjpeg.so \
+    vendor/leke/L05/proprietary/lib/libmmjpeg_interface.so:system/lib/libmmjpeg_interface.so \
+    vendor/leke/L05/proprietary/lib/libqomx_core.so:system/lib/libqomx_core.so \
     vendor/leke/L05/proprietary/vendor/lib/libmmosal.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmosal.so \
     vendor/leke/L05/proprietary/vendor/lib/libmmparser.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmparser.so \
     vendor/leke/L05/proprietary/vendor/lib/libmmparser_lite.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmparser_lite.so \
@@ -1593,6 +1576,7 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/vendor/lib/libsensor1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsensor1.so \
     vendor/leke/L05/proprietary/vendor/lib/libsensor_reg.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsensor_reg.so \
     vendor/leke/L05/proprietary/vendor/lib/libsettings.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsettings.so \
+    vendor/leke/L05/proprietary/vendor/lib/libprotobuf-v.so:$(TARGET_COPY_OUT_VENDOR)/lib/libprotobuf-v.so \
     vendor/leke/L05/proprietary/vendor/lib/libsi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsi.so \
     vendor/leke/L05/proprietary/vendor/lib/libslimclient.so:$(TARGET_COPY_OUT_VENDOR)/lib/libslimclient.so \
     vendor/leke/L05/proprietary/vendor/lib/libsmemlog.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsmemlog.so \
@@ -1651,7 +1635,6 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/vendor/lib/mmi_lcd.so:$(TARGET_COPY_OUT_VENDOR)/lib/mmi_lcd.so \
     vendor/leke/L05/proprietary/vendor/lib/mmi_light.so:$(TARGET_COPY_OUT_VENDOR)/lib/mmi_light.so \
     vendor/leke/L05/proprietary/vendor/lib/mmi_memory.so:$(TARGET_COPY_OUT_VENDOR)/lib/mmi_memory.so \
-    vendor/leke/L05/proprietary/vendor/lib/mmi_nfc.so:$(TARGET_COPY_OUT_VENDOR)/lib/mmi_nfc.so \
     vendor/leke/L05/proprietary/vendor/lib/mmi_sensor.so:$(TARGET_COPY_OUT_VENDOR)/lib/mmi_sensor.so \
     vendor/leke/L05/proprietary/vendor/lib/mmi_sim.so:$(TARGET_COPY_OUT_VENDOR)/lib/mmi_sim.so \
     vendor/leke/L05/proprietary/vendor/lib/mmi_storage.so:$(TARGET_COPY_OUT_VENDOR)/lib/mmi_storage.so \
@@ -1693,7 +1676,6 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/vendor/lib64/hw/flp.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/flp.default.so \
     vendor/leke/L05/proprietary/vendor/lib64/hw/gatekeeper.msm8953.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/gatekeeper.msm8953.so \
     vendor/leke/L05/proprietary/vendor/lib64/hw/keystore.msm8953.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/keystore.msm8953.so \
-    vendor/leke/L05/proprietary/vendor/lib64/hw/nfc_nci.nqx.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/nfc_nci.nqx.default.so \
     vendor/leke/L05/proprietary/vendor/lib64/hw/vulkan.msm8953.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vulkan.msm8953.so \
     vendor/leke/L05/proprietary/vendor/lib64/hw/wbc_hal.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/wbc_hal.default.so \
     vendor/leke/L05/proprietary/vendor/lib64/lib-dplmedia.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib-dplmedia.so \
@@ -1780,7 +1762,6 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/vendor/lib64/libaudioparsers.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudioparsers.so \
     vendor/leke/L05/proprietary/vendor/lib64/libavenhancements.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libavenhancements.so \
     vendor/leke/L05/proprietary/vendor/lib64/libbccQTI.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbccQTI.so \
-    vendor/leke/L05/proprietary/vendor/lib64/libbt-vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbt-vendor.so \
     vendor/leke/L05/proprietary/vendor/lib64/libbtnv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbtnv.so \
     vendor/leke/L05/proprietary/vendor/lib64/libc2d30-a3xx.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libc2d30-a3xx.so \
     vendor/leke/L05/proprietary/vendor/lib64/libc2d30-a4xx.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libc2d30-a4xx.so \
@@ -1877,8 +1858,6 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/vendor/lib64/libmmwfdsinkinterface.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmmwfdsinkinterface.so \
     vendor/leke/L05/proprietary/vendor/lib64/libmmwfdsrcinterface.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmmwfdsrcinterface.so \
     vendor/leke/L05/proprietary/vendor/lib64/libnetmgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnetmgr.so \
-    vendor/leke/L05/proprietary/vendor/lib64/libnqnfc-nci.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnqnfc-nci.so \
-    vendor/leke/L05/proprietary/vendor/lib64/libnqnfc_nci_jni.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnqnfc_nci_jni.so \
     vendor/leke/L05/proprietary/vendor/lib64/libp61-jcop-kit.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libp61-jcop-kit.so \
     vendor/leke/L05/proprietary/vendor/lib64/libperipheral_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libperipheral_client.so \
     vendor/leke/L05/proprietary/vendor/lib64/libpvr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpvr.so \
@@ -1948,6 +1927,7 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/vendor/lib64/libsensor1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsensor1.so \
     vendor/leke/L05/proprietary/vendor/lib64/libsensor_reg.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsensor_reg.so \
     vendor/leke/L05/proprietary/vendor/lib64/libsettings.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsettings.so \
+    vendor/leke/L05/proprietary/vendor/lib64/libprotobuf-v.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-v.so \
     vendor/leke/L05/proprietary/vendor/lib64/libsi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsi.so \
     vendor/leke/L05/proprietary/vendor/lib64/libslimclient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libslimclient.so \
     vendor/leke/L05/proprietary/vendor/lib64/libsmemlog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsmemlog.so \
@@ -1996,7 +1976,6 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/vendor/lib64/mmi_lcd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mmi_lcd.so \
     vendor/leke/L05/proprietary/vendor/lib64/mmi_light.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mmi_light.so \
     vendor/leke/L05/proprietary/vendor/lib64/mmi_memory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mmi_memory.so \
-    vendor/leke/L05/proprietary/vendor/lib64/mmi_nfc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mmi_nfc.so \
     vendor/leke/L05/proprietary/vendor/lib64/mmi_sensor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mmi_sensor.so \
     vendor/leke/L05/proprietary/vendor/lib64/mmi_sim.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mmi_sim.so \
     vendor/leke/L05/proprietary/vendor/lib64/mmi_storage.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mmi_storage.so \
@@ -2011,14 +1990,3 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/vendor/lib64/soundfx/libqcreverb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libqcreverb.so \
     vendor/leke/L05/proprietary/vendor/lib64/soundfx/libqcvirt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libqcvirt.so \
     vendor/leke/L05/proprietary/vendor/qcril.db:$(TARGET_COPY_OUT_VENDOR)/qcril.db
-
-PRODUCT_PACKAGES += \
-    CABLService \
-    DataStorageCleanerService \
-    GsmaNfcService \
-    SVIService \
-    SmartcardService \
-    StorageCleaner \
-    colorservice \
-    ims \
-    imssettings
