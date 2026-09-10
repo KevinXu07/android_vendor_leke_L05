@@ -122,7 +122,7 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/framework/com.qti.dpmframework.jar:system/framework/com.qti.dpmframework.jar \
     vendor/leke/L05/proprietary/framework/com.qti.location.sdk.jar:system/framework/com.qti.location.sdk.jar \
     vendor/leke/L05/proprietary/framework/com.qti.snapdragon.sdk.display.jar:system/framework/com.qti.snapdragon.sdk.display.jar \
-    vendor/leke/L05/proprietary/framework/com.quicinc.cne.jar:system/framework/com.quicinc.cne.jar \
+    device/leke/L05/prebuilt/radio/com.quicinc.cne.jar:system/framework/com.quicinc.cne.jar \
     vendor/leke/L05/proprietary/framework/dpmapi.jar:system/framework/dpmapi.jar \
     vendor/leke/L05/proprietary/framework/izat.xt.srv.jar:system/framework/izat.xt.srv.jar \
     vendor/leke/L05/proprietary/framework/qcrilhook.jar:system/framework/qcrilhook.jar \
@@ -182,7 +182,7 @@ PRODUCT_COPY_FILES += \
     vendor/leke/L05/proprietary/vendor/firmware/libpn548ad_fw.so:$(TARGET_COPY_OUT_VENDOR)/firmware/libpn548ad_fw.so \
     vendor/leke/L05/proprietary/vendor/firmware/libpn551_fw.so:$(TARGET_COPY_OUT_VENDOR)/firmware/libpn551_fw.so \
     vendor/leke/L05/proprietary/vendor/firmware/libpn553_fw.so:$(TARGET_COPY_OUT_VENDOR)/firmware/libpn553_fw.so \
-    vendor/leke/L05/proprietary/vendor/framework/qti-vzw-ims-internal.jar:$(TARGET_COPY_OUT_VENDOR)/framework/qti-vzw-ims-internal.jar \
+    device/leke/L05/prebuilt/radio/qti-vzw-ims-internal.jar:$(TARGET_COPY_OUT_VENDOR)/framework/qti-vzw-ims-internal.jar \
     vendor/leke/L05/proprietary/vendor/lib/drm/libomadrmengine.so:$(TARGET_COPY_OUT_VENDOR)/lib/drm/libomadrmengine.so \
     vendor/leke/L05/proprietary/vendor/lib/egl/eglSubDriverAndroid.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/eglSubDriverAndroid.so \
     vendor/leke/L05/proprietary/vendor/lib/egl/libEGL_adreno.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libEGL_adreno.so \
